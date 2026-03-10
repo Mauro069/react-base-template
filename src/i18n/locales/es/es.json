@@ -1,0 +1,8 @@
+{
+  "common": {
+    "app": {
+      "title": "React Vite Template",
+      "description": "Un template de React listo para producción"
+    }
+  }
+}

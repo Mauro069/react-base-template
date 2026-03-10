@@ -1,0 +1,8 @@
+{
+  "generic": "Algo salió mal. Por favor, inténtalo de nuevo.",
+  "network": "Error de red. Verifica tu conexión a internet.",
+  "notFound": "Recurso no encontrado.",
+  "unauthorized": "No tienes autorización para realizar esta acción.",
+  "forbidden": "Acceso denegado.",
+  "serverError": "Error del servidor. Por favor, inténtalo más tarde."
+}

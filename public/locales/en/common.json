@@ -1,0 +1,33 @@
+{
+  "app": {
+    "title": "React Vite Template",
+    "description": "A production-ready React template"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "loading": "Loading..."
+  },
+  "pages": {
+    "home": {
+      "title": "Welcome",
+      "subtitle": "Get started by editing src/App.tsx"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you are looking for does not exist.",
+      "backHome": "Back to home"
+    }
+  }
+}
